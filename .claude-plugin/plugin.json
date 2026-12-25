@@ -1,7 +1,7 @@
 {
   "name": "rozental",
   "displayName": "Розенталь",
-  "version": "1.0.7",
+  "version": "1.1.0",
   "description": "Для русского языка · For Russian. Скилл-корректор: проверяет и исправляет тексты. Находит ошибки в орфографии, пунктуации и грамматике. / A proofreading skill: checks and corrects texts. Finds mistakes in spelling, punctuation and grammar.",
   "author": {
     "name": "Rodion Scryabin (beaverbeard)",
